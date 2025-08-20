@@ -1,0 +1,28 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Run Verilog",
+        "type": "shell",
+        "command": "iverilog",
+        "args": [
+          "-o", "output.out",
+          "${file}"
+        ],
+        "group": {
+          "kind": "build",
+          "isDefault": true
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Execute Verilog",
+        "type": "shell",
+        "command": "vvp",
+        "args": ["output.out"],
+        "dependsOn": "Run Verilog",
+        "problemMatcher": []
+      }
+    ]
+  }
+  

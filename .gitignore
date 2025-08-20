@@ -1,0 +1,7 @@
+**/logs/**
+yosys/
+**.txt
+grov_app/vcd_signals.txt
+vcd_signals.txt
+grov_app/vcd_signals.txt
+vcd_signals.txt
